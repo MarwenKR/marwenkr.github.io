@@ -1086,6 +1086,21 @@ section + section::before {
     margin-top: 0.4rem;
 }
 
+.status-badge {
+    display: inline-block;
+    margin-left: 0.5rem;
+    padding: 0.12rem 0.55rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--accent-warm);
+    background: var(--bg-glass);
+    border: 1px solid var(--accent-warm);
+    border-radius: 999px;
+    vertical-align: middle;
+}
+
 /* ========================================
    Experience
    ======================================== */
